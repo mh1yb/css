@@ -1,0 +1,31 @@
+#p1{
+    direction: ltr;
+}
+#p2{
+    direction: rtl;
+}
+p{
+    direction: rtl;
+unicode-bidi: bidi-override;
+}
+img.a {
+    vertical-align: baseline;
+}
+img.b {
+    vertical-align: text-top;
+}
+img.c {
+    vertical-align: text-bottom;
+}
+img.d {
+    vertical-align: sub;
+}
+img.e {
+    vertical-align: super;
+}
+@font-face{
+    font-family: 'newfon';
+    src: url(da-streets.ttf);
+}
+h1{text-align: center; 
+   font-family: 'newfon';}
